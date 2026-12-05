@@ -1,0 +1,176 @@
+{
+    "version":  "v1",
+    "totalBytes":  454986974,
+    "chunks":  [
+                   {
+                       "name":  "res_001.zip",
+                       "size":  14309444,
+                       "sha256":  "5e243813eefc11f17223847bbee94be60eab5b6b28577421c774b6677f060579"
+                   },
+                   {
+                       "name":  "res_002.zip",
+                       "size":  12487204,
+                       "sha256":  "b77bc6f56e15b7a34088473489da68a2a6316ad53f1d4c53accc4ab55951b7a5"
+                   },
+                   {
+                       "name":  "res_003.zip",
+                       "size":  14266009,
+                       "sha256":  "217760e31ca5afc04ec5cdc027729f61e77908a2c3c687209ca5bdc763a9eb50"
+                   },
+                   {
+                       "name":  "res_004.zip",
+                       "size":  14214699,
+                       "sha256":  "22cd118e43f85007539e93263c6664768039b5d55f3205b0bb0a226ab8cf565d"
+                   },
+                   {
+                       "name":  "res_005.zip",
+                       "size":  14424186,
+                       "sha256":  "3ee182bc94c3f48c52500ba55dc3dc223809592c2afbce1903ecb7cf72c52b7c"
+                   },
+                   {
+                       "name":  "res_006.zip",
+                       "size":  13879821,
+                       "sha256":  "ceb92525be37b37dee17daa95bafd1bd6548db58175a29997d9722c8500a4fff"
+                   },
+                   {
+                       "name":  "res_007.zip",
+                       "size":  12400229,
+                       "sha256":  "e12b6a8dcb57c6f5f84b086f4947da7b6908f6e25850946e1fc9437dfcf64dc9"
+                   },
+                   {
+                       "name":  "res_008.zip",
+                       "size":  3645593,
+                       "sha256":  "e2791496caa725e6f12af5b7f60db03de094110da0714edd1e6bb8f250c5fe64"
+                   },
+                   {
+                       "name":  "res_009.zip",
+                       "size":  13950349,
+                       "sha256":  "bce9c75cc3deffdf4b022449ffeed5718dd06a245da141dec7eb305d688903e8"
+                   },
+                   {
+                       "name":  "res_010.zip",
+                       "size":  9873698,
+                       "sha256":  "122f46436e4ebf8ea5a7e57601ed49f1470ea161872e610e3acc46d65d8f82a7"
+                   },
+                   {
+                       "name":  "res_011.zip",
+                       "size":  14309212,
+                       "sha256":  "913731e20424484651d7e0160ae0ed9f46d2935886c4871b15d5809f165cc11e"
+                   },
+                   {
+                       "name":  "res_012.zip",
+                       "size":  3450264,
+                       "sha256":  "e73730c6454ef091320f9a1a2c9ebccf55ddb8fd70032652939aa3866ad19a19"
+                   },
+                   {
+                       "name":  "res_013.zip",
+                       "size":  14661041,
+                       "sha256":  "b921339753d27bef013bbf8b7cd53be08ad06eb9c81c01b74e4cc56c3e2779b8"
+                   },
+                   {
+                       "name":  "res_014.zip",
+                       "size":  13213566,
+                       "sha256":  "937184fe18a9a3cc6497029f983ee00a4f442263ee93d5f2ff379d33c5cbbfe9"
+                   },
+                   {
+                       "name":  "res_015.zip",
+                       "size":  7825591,
+                       "sha256":  "fff8a2e7d78024f8511c2c262f12c3f55172102396b067d2f4e51c9ce64cf822"
+                   },
+                   {
+                       "name":  "res_016.zip",
+                       "size":  28506474,
+                       "sha256":  "eddb222372cec4af513f9a42d54a7a79c7dcc33f97ff59d9a7564828c1dfe33a"
+                   },
+                   {
+                       "name":  "res_017.zip",
+                       "size":  14368000,
+                       "sha256":  "831e79d1428f1d238db8f2f8fcb8366548a8456ba0fd8db7a5f9d4602e89b286"
+                   },
+                   {
+                       "name":  "res_018.zip",
+                       "size":  4060355,
+                       "sha256":  "2f906efc9df89ce4d0dea09d25dd6eeb1ef13cb9557e888f8493322980c482cc"
+                   },
+                   {
+                       "name":  "res_019.zip",
+                       "size":  14672503,
+                       "sha256":  "81ce88dbdf476c5d63b14862ed7fb0315ac9069d1fab220e45ccde9f6c425e82"
+                   },
+                   {
+                       "name":  "res_020.zip",
+                       "size":  14250136,
+                       "sha256":  "6f050f30ef35e71521b7627254beb314a1a7d6fcac1fb270bd76810182f1da7e"
+                   },
+                   {
+                       "name":  "res_021.zip",
+                       "size":  14019868,
+                       "sha256":  "2f9cd4db94a95c3425213a1b6be216e47c3bcd6bd77f47ef62fa60e0e5fe711e"
+                   },
+                   {
+                       "name":  "res_022.zip",
+                       "size":  14521543,
+                       "sha256":  "1cb3757d8c57ede20d2b932a13c888dcc7264599aef0e712eb9906539b9bbe5a"
+                   },
+                   {
+                       "name":  "res_023.zip",
+                       "size":  2583195,
+                       "sha256":  "d17c10a22da69b729a00b5c8333fc33385de6ffead0dbcbbc6c78141067fce70"
+                   },
+                   {
+                       "name":  "res_024.zip",
+                       "size":  14602645,
+                       "sha256":  "091c87e406367313306b6da13f8e2838bafb7883c91d61cdf115a30f8b1437ec"
+                   },
+                   {
+                       "name":  "res_025.zip",
+                       "size":  14683085,
+                       "sha256":  "6762710e687f6bf71cf4c57b30a84b22e4edb63610bfa500d26728c516bb76b3"
+                   },
+                   {
+                       "name":  "res_026.zip",
+                       "size":  14078588,
+                       "sha256":  "5ef7240a9152ab877e475d53dc971574d5547ccb682d481809da3ff26132f2de"
+                   },
+                   {
+                       "name":  "res_027.zip",
+                       "size":  13304730,
+                       "sha256":  "53a40a65b16eaccce2827d2163c3a6b47b5e12056765f3d771eb41f312c60bb5"
+                   },
+                   {
+                       "name":  "res_028.zip",
+                       "size":  7671540,
+                       "sha256":  "eb4dab08c62e5c400c94562bac4abf7ece7e048afc2a60d9af6fe9c2ede01834"
+                   },
+                   {
+                       "name":  "res_029.zip",
+                       "size":  46066402,
+                       "sha256":  "0dad511ceaf1f5b6fe300f8c60c8ba5a3cac327939b8622a7d352e719e9f3596"
+                   },
+                   {
+                       "name":  "res_030.zip",
+                       "size":  19519770,
+                       "sha256":  "5fce4fde1e0121ad2dbe5e40ff8309544c180fccf63c56b194ec7f3308a2b66f"
+                   },
+                   {
+                       "name":  "res_031.zip",
+                       "size":  8794306,
+                       "sha256":  "ee266259f8feb994894dd3e1267aa9ff154e966089d9eb9da3d642b6a2224f9d"
+                   },
+                   {
+                       "name":  "res_032.zip",
+                       "size":  16653373,
+                       "sha256":  "747c599c6f2a43bf7f7b28a6a52ebb1e34ae3ca192676760164ecb618ed3bed3"
+                   },
+                   {
+                       "name":  "res_033.zip",
+                       "size":  14432428,
+                       "sha256":  "7872699a09698982215c0745e766117ae7535c422f017c7a538d1b36e353d557"
+                   },
+                   {
+                       "name":  "res_034.zip",
+                       "size":  1287127,
+                       "sha256":  "f3b700a2f7f55729b9d0d6d3ec89f3c4f09e30c6c21b3e940cce2ee3b61eae43"
+                   }
+               ]
+}
