@@ -10173,6 +10173,2004 @@
             "textureAssets": [
                 "texture_0"
             ]
+        },
+        {
+            "itemId": 3221,
+            "itemIds": [
+                3221
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_001/id30_001",
+            "bundleName": "spine_id30_001_92955597bff771aceea1.zip",
+            "sha256": "92955597bff771aceea1b1372e4a3fb5061c40adc85c93530ff29ed3ae0048c4",
+            "crc": "2433701745",
+            "size": 139948,
+            "unityHash": "92955597bff771aceea1b1372e4a3fb5",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3222,
+            "itemIds": [
+                3222
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_002/id30_002",
+            "bundleName": "spine_id30_002_051f359114beaba9789e.zip",
+            "sha256": "051f359114beaba9789e9e3a0b132471b42c3b33daabcc65df1b499dfecb2f2b",
+            "crc": "3143280168",
+            "size": 119267,
+            "unityHash": "051f359114beaba9789e9e3a0b132471",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3223,
+            "itemIds": [
+                3223
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_003/id30_003",
+            "bundleName": "spine_id30_003_baff0482a67dab6a63c6.zip",
+            "sha256": "baff0482a67dab6a63c683c742185185fd62eca6fe35c20010cb1f643a2e7a50",
+            "crc": "4250653494",
+            "size": 119557,
+            "unityHash": "baff0482a67dab6a63c683c742185185",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3224,
+            "itemIds": [
+                3224
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_004/id30_004",
+            "bundleName": "spine_id30_004_21ebc7e5853a0a425cd4.zip",
+            "sha256": "21ebc7e5853a0a425cd46522d281bc594ce045e25192c9123a9f603973a57307",
+            "crc": "2080763772",
+            "size": 135507,
+            "unityHash": "21ebc7e5853a0a425cd46522d281bc59",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3225,
+            "itemIds": [
+                3225
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_005/id30_005",
+            "bundleName": "spine_id30_005_2ab795b564708c9ec21a.zip",
+            "sha256": "2ab795b564708c9ec21adc211bfb00e641efbc1a3008adf3ea449dfa426ae7a7",
+            "crc": "3287746997",
+            "size": 110231,
+            "unityHash": "2ab795b564708c9ec21adc211bfb00e6",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3226,
+            "itemIds": [
+                3226
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_006/id30_006",
+            "bundleName": "spine_id30_006_809039e60e825b8e7a73.zip",
+            "sha256": "809039e60e825b8e7a73ea33574a341e520c15c7545a3e6627aedddf66feedff",
+            "crc": "3910854656",
+            "size": 109679,
+            "unityHash": "809039e60e825b8e7a73ea33574a341e",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3227,
+            "itemIds": [
+                3227
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_007/id30_007",
+            "bundleName": "spine_id30_007_6ded865de5964462e4b8.zip",
+            "sha256": "6ded865de5964462e4b88ab2d60afd590c2a9f0b9e7238340e243a8492931f34",
+            "crc": "3589714805",
+            "size": 130743,
+            "unityHash": "6ded865de5964462e4b88ab2d60afd59",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3228,
+            "itemIds": [
+                3228
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_008/id30_008",
+            "bundleName": "spine_id30_008_537854dbbf3bbf821e64.zip",
+            "sha256": "537854dbbf3bbf821e6454e2d30ef3a81c305174dad4197990f8c4c340ec2566",
+            "crc": "816592984",
+            "size": 102885,
+            "unityHash": "537854dbbf3bbf821e6454e2d30ef3a8",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3229,
+            "itemIds": [
+                3229
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_009/id30_009",
+            "bundleName": "spine_id30_009_455e1394de256d1d80e8.zip",
+            "sha256": "455e1394de256d1d80e80625e051c27452fa9c8fb3d15d227af2ae61c2853a91",
+            "crc": "3426679732",
+            "size": 117973,
+            "unityHash": "455e1394de256d1d80e80625e051c274",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3230,
+            "itemIds": [
+                3230
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_010/id30_010",
+            "bundleName": "spine_id30_010_2c23d87c398a64027d6b.zip",
+            "sha256": "2c23d87c398a64027d6bd3e52d0a67dda9a635f6e0125f154ea1bca9687cd03a",
+            "crc": "860152129",
+            "size": 145403,
+            "unityHash": "2c23d87c398a64027d6bd3e52d0a67dd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3231,
+            "itemIds": [
+                3231
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_011/id30_011",
+            "bundleName": "spine_id30_011_83c0478034153ab9523e.zip",
+            "sha256": "83c0478034153ab9523e969454ac4cf821f34f417c396d57c885f24a4483ca66",
+            "crc": "1687857919",
+            "size": 77527,
+            "unityHash": "83c0478034153ab9523e969454ac4cf8",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3232,
+            "itemIds": [
+                3232
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_012/id30_012",
+            "bundleName": "spine_id30_012_4a6cd8bd1c2285d466f5.zip",
+            "sha256": "4a6cd8bd1c2285d466f512480d6ea3ce51bdd7adacbf67b22995dfbac1df5ca8",
+            "crc": "149411401",
+            "size": 80215,
+            "unityHash": "4a6cd8bd1c2285d466f512480d6ea3ce",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3233,
+            "itemIds": [
+                3233
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_013/id30_013",
+            "bundleName": "spine_id30_013_538975c3dfe17e793903.zip",
+            "sha256": "538975c3dfe17e79390397b7cbb163b6531261d7082af1c2cd599d46666970bd",
+            "crc": "709606955",
+            "size": 84426,
+            "unityHash": "538975c3dfe17e79390397b7cbb163b6",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3234,
+            "itemIds": [
+                3234
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_014/id30_014",
+            "bundleName": "spine_id30_014_14a18ecd57673719c307.zip",
+            "sha256": "14a18ecd57673719c3070cd8302160a7b236a0d804e1cc71e6f2edce3a8948a8",
+            "crc": "4106649847",
+            "size": 96766,
+            "unityHash": "14a18ecd57673719c3070cd8302160a7",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3235,
+            "itemIds": [
+                3235
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_015/id30_015",
+            "bundleName": "spine_id30_015_35a4e8e9b6ce890f1d23.zip",
+            "sha256": "35a4e8e9b6ce890f1d232d14351836ce07ea914c421b36ee44cd8bf4979541e9",
+            "crc": "1856682256",
+            "size": 150386,
+            "unityHash": "35a4e8e9b6ce890f1d232d14351836ce",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3236,
+            "itemIds": [
+                3236
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_016/id30_016",
+            "bundleName": "spine_id30_016_97100a040a4025d588fe.zip",
+            "sha256": "97100a040a4025d588fe91ee9064c18571324c02013afe5effe6b3ce82e3ac6c",
+            "crc": "2061475240",
+            "size": 150406,
+            "unityHash": "97100a040a4025d588fe91ee9064c185",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3237,
+            "itemIds": [
+                3237
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_017/id30_017",
+            "bundleName": "spine_id30_017_7de1b80f4abf68c3bff7.zip",
+            "sha256": "7de1b80f4abf68c3bff7596bf373498451b3fa8d6660d014656a689150a45789",
+            "crc": "954834917",
+            "size": 96434,
+            "unityHash": "7de1b80f4abf68c3bff7596bf3734984",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3238,
+            "itemIds": [
+                3238
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_018/id30_018",
+            "bundleName": "spine_id30_018_a0753c61ef857685e191.zip",
+            "sha256": "a0753c61ef857685e191b392ef171eb3af36e7a226cd63bad745eb7482b5b41e",
+            "crc": "1026759173",
+            "size": 151016,
+            "unityHash": "a0753c61ef857685e191b392ef171eb3",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3239,
+            "itemIds": [
+                3239
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_019/id30_019",
+            "bundleName": "spine_id30_019_e8d5f918a5d8ef672c14.zip",
+            "sha256": "e8d5f918a5d8ef672c145d37a47f8ebde4add7fa68e9e6a68b999fbd02d0595d",
+            "crc": "2394547638",
+            "size": 123067,
+            "unityHash": "e8d5f918a5d8ef672c145d37a47f8ebd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3240,
+            "itemIds": [
+                3240
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_020/id30_020",
+            "bundleName": "spine_id30_020_e994e2d6fdbc333ae904.zip",
+            "sha256": "e994e2d6fdbc333ae90420c2a6fea5e2a5fd3848b66e7a661b988ae024f9f65a",
+            "crc": "4108760471",
+            "size": 118712,
+            "unityHash": "e994e2d6fdbc333ae90420c2a6fea5e2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3241,
+            "itemIds": [
+                3241
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_021/id30_021",
+            "bundleName": "spine_id30_021_42af4a7405f14deff2a2.zip",
+            "sha256": "42af4a7405f14deff2a2b9c769f5e508a34372fc926a22836ff855b81ff41c51",
+            "crc": "2248556274",
+            "size": 114777,
+            "unityHash": "42af4a7405f14deff2a2b9c769f5e508",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3242,
+            "itemIds": [
+                3242
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_022/id30_022",
+            "bundleName": "spine_id30_022_84d06881f38e4b226bd3.zip",
+            "sha256": "84d06881f38e4b226bd3abef5cdfd513f4377e2314debe56a1f021a8f5b319a8",
+            "crc": "1682486265",
+            "size": 124533,
+            "unityHash": "84d06881f38e4b226bd3abef5cdfd513",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3243,
+            "itemIds": [
+                3243
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_023/id30_023",
+            "bundleName": "spine_id30_023_3f2f43d79d697c83d6f8.zip",
+            "sha256": "3f2f43d79d697c83d6f85a39cb1068fd5c4b1d8e55cd8563c7d6a4d4c3ac9aad",
+            "crc": "4200248903",
+            "size": 129309,
+            "unityHash": "3f2f43d79d697c83d6f85a39cb1068fd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3244,
+            "itemIds": [
+                3244
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_024/id30_024",
+            "bundleName": "spine_id30_024_0697f2020318248cc1c0.zip",
+            "sha256": "0697f2020318248cc1c06750416fdbbea3a53247fa9ec4b7feb7a9a885cd654e",
+            "crc": "1897236363",
+            "size": 144592,
+            "unityHash": "0697f2020318248cc1c06750416fdbbe",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3245,
+            "itemIds": [
+                3245
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_025/id30_025",
+            "bundleName": "spine_id30_025_89688983add4d1257c39.zip",
+            "sha256": "89688983add4d1257c392b2214590c3695e67d18a542bf3308ebd05ba04b67f1",
+            "crc": "1440265477",
+            "size": 116185,
+            "unityHash": "89688983add4d1257c392b2214590c36",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3246,
+            "itemIds": [
+                3246
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_026/id30_026",
+            "bundleName": "spine_id30_026_e39be8be36352f76e2c8.zip",
+            "sha256": "e39be8be36352f76e2c8ec515c3403ab7c0834a942f41f46d8f5395896f74333",
+            "crc": "2772831112",
+            "size": 121050,
+            "unityHash": "e39be8be36352f76e2c8ec515c3403ab",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3247,
+            "itemIds": [
+                3247
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_027/id30_027",
+            "bundleName": "spine_id30_027_6381318b09a88717a63c.zip",
+            "sha256": "6381318b09a88717a63cc491df08ecb3e25ccd49af3935566040f7b2aee5cec8",
+            "crc": "908475604",
+            "size": 122068,
+            "unityHash": "6381318b09a88717a63cc491df08ecb3",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3248,
+            "itemIds": [
+                3248
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_028/id30_028",
+            "bundleName": "spine_id30_028_d6ea26aeac3394961e27.zip",
+            "sha256": "d6ea26aeac3394961e271092f4e46fed74404b5fc35d9355af1a6c1a60b39025",
+            "crc": "2936342169",
+            "size": 121573,
+            "unityHash": "d6ea26aeac3394961e271092f4e46fed",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3249,
+            "itemIds": [
+                3249
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_029/id30_029",
+            "bundleName": "spine_id30_029_090297db7e40fc3fcdc1.zip",
+            "sha256": "090297db7e40fc3fcdc1d460394f92a2beff5c9cc833da750bafa14e840218d0",
+            "crc": "2992768362",
+            "size": 121511,
+            "unityHash": "090297db7e40fc3fcdc1d460394f92a2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3250,
+            "itemIds": [
+                3250
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_030/id30_030",
+            "bundleName": "spine_id30_030_02dfb9bf2608d4ae0c00.zip",
+            "sha256": "02dfb9bf2608d4ae0c00feefe3e66f27b9050ac24e2af8d7942a47bd28773267",
+            "crc": "2247430211",
+            "size": 121838,
+            "unityHash": "02dfb9bf2608d4ae0c00feefe3e66f27",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3251,
+            "itemIds": [
+                3251
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_031/id30_031",
+            "bundleName": "spine_id30_031_84da8920b8d97c554ac9.zip",
+            "sha256": "84da8920b8d97c554ac9a7d5249651908be111bdc6466a1d2c4767adf19b1410",
+            "crc": "2706938114",
+            "size": 125387,
+            "unityHash": "84da8920b8d97c554ac9a7d524965190",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3252,
+            "itemIds": [
+                3252
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_032/id30_032",
+            "bundleName": "spine_id30_032_30294cf78373260d20fd.zip",
+            "sha256": "30294cf78373260d20fd686f1ae6cf56355f4e718e6a5b4caabead4d577f7165",
+            "crc": "4128526636",
+            "size": 124882,
+            "unityHash": "30294cf78373260d20fd686f1ae6cf56",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3253,
+            "itemIds": [
+                3253
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_033/id30_033",
+            "bundleName": "spine_id30_033_049829a444be6b06ba3f.zip",
+            "sha256": "049829a444be6b06ba3fab02928046dde967fd55c7d7004c99dbb408c79532dc",
+            "crc": "1021944170",
+            "size": 125525,
+            "unityHash": "049829a444be6b06ba3fab02928046dd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3254,
+            "itemIds": [
+                3254
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_034/id30_034",
+            "bundleName": "spine_id30_034_0ad8b73636056d05b850.zip",
+            "sha256": "0ad8b73636056d05b850b0b493d7181a0301eab007ecefa6305f6d99df0f3415",
+            "crc": "2819753253",
+            "size": 124468,
+            "unityHash": "0ad8b73636056d05b850b0b493d7181a",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3255,
+            "itemIds": [
+                3255
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_035/id30_035",
+            "bundleName": "spine_id30_035_e5bdb0f21418f4ccb689.zip",
+            "sha256": "e5bdb0f21418f4ccb689330a91f0edfd898691c1b3055447b3e57b9e7c3e6dca",
+            "crc": "3132262891",
+            "size": 121181,
+            "unityHash": "e5bdb0f21418f4ccb689330a91f0edfd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3256,
+            "itemIds": [
+                3256
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_036/id30_036",
+            "bundleName": "spine_id30_036_d05da9abb7b4a585f9f8.zip",
+            "sha256": "d05da9abb7b4a585f9f8c3203aa8e2e21aac17560b42d0705ebdbb96eb14e89c",
+            "crc": "436497796",
+            "size": 127269,
+            "unityHash": "d05da9abb7b4a585f9f8c3203aa8e2e2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3257,
+            "itemIds": [
+                3257
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_037/id30_037",
+            "bundleName": "spine_id30_037_206a77b9b3cb7ebf2590.zip",
+            "sha256": "206a77b9b3cb7ebf2590d7d3af51a5057ff041abb8f894817d1d3adcae17604c",
+            "crc": "4291316864",
+            "size": 126265,
+            "unityHash": "206a77b9b3cb7ebf2590d7d3af51a505",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3258,
+            "itemIds": [
+                3258
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_038/id30_038",
+            "bundleName": "spine_id30_038_874cb6ad8a6e53e7902e.zip",
+            "sha256": "874cb6ad8a6e53e7902eedafe197c7d2b55672dd82c215f759e9d7b21482049b",
+            "crc": "4202781157",
+            "size": 118250,
+            "unityHash": "874cb6ad8a6e53e7902eedafe197c7d2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3259,
+            "itemIds": [
+                3259
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_039/id30_039",
+            "bundleName": "spine_id30_039_8e22453ab46f5cf60b22.zip",
+            "sha256": "8e22453ab46f5cf60b22b75e8f706756e45c3dcdf69319b1c1d205cefcb95b43",
+            "crc": "2613420795",
+            "size": 127563,
+            "unityHash": "8e22453ab46f5cf60b22b75e8f706756",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3260,
+            "itemIds": [
+                3260
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_040/id30_040",
+            "bundleName": "spine_id30_040_874631f5e09fe0beedc8.zip",
+            "sha256": "874631f5e09fe0beedc8daeb88ae0f665b5c5f194f3b52382837a9bcc313f84b",
+            "crc": "2504837994",
+            "size": 97390,
+            "unityHash": "874631f5e09fe0beedc8daeb88ae0f66",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3261,
+            "itemIds": [
+                3261
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_041/id30_041",
+            "bundleName": "spine_id30_041_627758d3578269f1ba54.zip",
+            "sha256": "627758d3578269f1ba549ea1347363ff3bdec0c373f4df52793dce31dfede2e0",
+            "crc": "879796613",
+            "size": 118210,
+            "unityHash": "627758d3578269f1ba549ea1347363ff",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3262,
+            "itemIds": [
+                3262
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_042/id30_042",
+            "bundleName": "spine_id30_042_882ec710c81df0e0529d.zip",
+            "sha256": "882ec710c81df0e0529d0dad11475cf67b321ec4acfda2cad01419fb6658811f",
+            "crc": "850637890",
+            "size": 225933,
+            "unityHash": "882ec710c81df0e0529d0dad11475cf6",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3263,
+            "itemIds": [
+                3263
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_043/id30_043",
+            "bundleName": "spine_id30_043_ae18d311f10d3028b8fe.zip",
+            "sha256": "ae18d311f10d3028b8fe43d970f1085d609265d394c31c96f6a27df9e6cf49f1",
+            "crc": "1172696105",
+            "size": 154744,
+            "unityHash": "ae18d311f10d3028b8fe43d970f1085d",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3264,
+            "itemIds": [
+                3264
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_044/id30_044",
+            "bundleName": "spine_id30_044_49c446e105de4659ad92.zip",
+            "sha256": "49c446e105de4659ad92437318d4cb7861e733c44a7d194f5d656150b51a9828",
+            "crc": "500380369",
+            "size": 110280,
+            "unityHash": "49c446e105de4659ad92437318d4cb78",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3265,
+            "itemIds": [
+                3265
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_045/id30_045",
+            "bundleName": "spine_id30_045_fa7aa6654c0d6366e25a.zip",
+            "sha256": "fa7aa6654c0d6366e25a1bcd7b715720c6df986c33d7920b4e331f2e7d7817d1",
+            "crc": "405864074",
+            "size": 173433,
+            "unityHash": "fa7aa6654c0d6366e25a1bcd7b715720",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3266,
+            "itemIds": [
+                3266
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_046/id30_046",
+            "bundleName": "spine_id30_046_cba84a679cd0f074e8ea.zip",
+            "sha256": "cba84a679cd0f074e8ea94b39d488b89474c08208e76c60278e38cd7d4cd1f5c",
+            "crc": "2074160359",
+            "size": 139706,
+            "unityHash": "cba84a679cd0f074e8ea94b39d488b89",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3267,
+            "itemIds": [
+                3267
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_047/id30_047",
+            "bundleName": "spine_id30_047_05eb2567dd8f260a9ae6.zip",
+            "sha256": "05eb2567dd8f260a9ae6b17ce2a638d201f2dc060cc259e79744978cdb170282",
+            "crc": "304285521",
+            "size": 136351,
+            "unityHash": "05eb2567dd8f260a9ae6b17ce2a638d2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3268,
+            "itemIds": [
+                3268
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_048/id30_048",
+            "bundleName": "spine_id30_048_7faec6eeaa5904ff220d.zip",
+            "sha256": "7faec6eeaa5904ff220d70159ff91f222b6d159239eb5dba36d53006bc32467a",
+            "crc": "2679421227",
+            "size": 114436,
+            "unityHash": "7faec6eeaa5904ff220d70159ff91f22",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3269,
+            "itemIds": [
+                3269
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_049/id30_049",
+            "bundleName": "spine_id30_049_eedbd8c76ab8fb2545d2.zip",
+            "sha256": "eedbd8c76ab8fb2545d23da61cb714e1cd2a2cad2e2d10941cedeea1ad79d2b1",
+            "crc": "3718613603",
+            "size": 109501,
+            "unityHash": "eedbd8c76ab8fb2545d23da61cb714e1",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3270,
+            "itemIds": [
+                3270
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_050/id30_050",
+            "bundleName": "spine_id30_050_724f77ceabeba22ebae8.zip",
+            "sha256": "724f77ceabeba22ebae850df02daa3b157e6b62ea137066bcec6b7a45158e07c",
+            "crc": "2213357033",
+            "size": 151580,
+            "unityHash": "724f77ceabeba22ebae850df02daa3b1",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3271,
+            "itemIds": [
+                3271
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_051/id30_051",
+            "bundleName": "spine_id30_051_f1b913b84a9f88bacb7f.zip",
+            "sha256": "f1b913b84a9f88bacb7fe9357224ebf46aab2828519f819865b580a83deae03d",
+            "crc": "3173769781",
+            "size": 118792,
+            "unityHash": "f1b913b84a9f88bacb7fe9357224ebf4",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3272,
+            "itemIds": [
+                3272
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_052/id30_052",
+            "bundleName": "spine_id30_052_929d4368327aaa1904f7.zip",
+            "sha256": "929d4368327aaa1904f7a293a4ae5dd37da2e93ce6e6e10d4fa563502abc7be2",
+            "crc": "4148601164",
+            "size": 137699,
+            "unityHash": "929d4368327aaa1904f7a293a4ae5dd3",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3273,
+            "itemIds": [
+                3273
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_053/id30_053",
+            "bundleName": "spine_id30_053_e69fd115041554706428.zip",
+            "sha256": "e69fd115041554706428c2924b8c75925d42a596814b764221a3aef5ea59bfaf",
+            "crc": "4001012740",
+            "size": 125601,
+            "unityHash": "e69fd115041554706428c2924b8c7592",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3274,
+            "itemIds": [
+                3274
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_054/id30_054",
+            "bundleName": "spine_id30_054_ce4ef9c643e76739f5fe.zip",
+            "sha256": "ce4ef9c643e76739f5fef93844ca19b8d4f4501f08574a7f2ceecf1c829f1e05",
+            "crc": "2482399497",
+            "size": 103826,
+            "unityHash": "ce4ef9c643e76739f5fef93844ca19b8",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3275,
+            "itemIds": [
+                3275
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_055/id30_055",
+            "bundleName": "spine_id30_055_16f041d537fb8b1ea07f.zip",
+            "sha256": "16f041d537fb8b1ea07f99c4c45c1548d97b51812f7b4c778b995e60a1a1c21e",
+            "crc": "1018419934",
+            "size": 144089,
+            "unityHash": "16f041d537fb8b1ea07f99c4c45c1548",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3276,
+            "itemIds": [
+                3276
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_056/id30_056",
+            "bundleName": "spine_id30_056_fad9f05080b7e69c5ad5.zip",
+            "sha256": "fad9f05080b7e69c5ad5a265dc12c897643f772aad84042bbddff7c6fc536e30",
+            "crc": "2417175722",
+            "size": 155610,
+            "unityHash": "fad9f05080b7e69c5ad5a265dc12c897",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3277,
+            "itemIds": [
+                3277
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_057/id30_057",
+            "bundleName": "spine_id30_057_129d71c9a581ecd6662c.zip",
+            "sha256": "129d71c9a581ecd6662c9e20d8a9be9f8e7c74f7575710e90a73f92bdef240e2",
+            "crc": "613501507",
+            "size": 129676,
+            "unityHash": "129d71c9a581ecd6662c9e20d8a9be9f",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3278,
+            "itemIds": [
+                3278
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_058/id30_058",
+            "bundleName": "spine_id30_058_a70807eabc839cf62d3c.zip",
+            "sha256": "a70807eabc839cf62d3c2c96470b1be4ffba0529c476408ae22fb36b8c87427a",
+            "crc": "999193998",
+            "size": 90927,
+            "unityHash": "a70807eabc839cf62d3c2c96470b1be4",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3279,
+            "itemIds": [
+                3279
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_059/id30_059",
+            "bundleName": "spine_id30_059_feb537ea3dad308ab433.zip",
+            "sha256": "feb537ea3dad308ab4335cebb80675f98f083707728d13fd51457fa9df19d876",
+            "crc": "3630998269",
+            "size": 114739,
+            "unityHash": "feb537ea3dad308ab4335cebb80675f9",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3280,
+            "itemIds": [
+                3280
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_060/id30_060",
+            "bundleName": "spine_id30_060_40a62471627ce88fa306.zip",
+            "sha256": "40a62471627ce88fa306f26a62620208408717cbd5aa6c655c48d8261587c6fc",
+            "crc": "2407672541",
+            "size": 131738,
+            "unityHash": "40a62471627ce88fa306f26a62620208",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3281,
+            "itemIds": [
+                3281
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_061/id30_061",
+            "bundleName": "spine_id30_061_db1db63af28c5fbeca1b.zip",
+            "sha256": "db1db63af28c5fbeca1b537414dd00a59dd0ec959557fcc2735e20783a41a155",
+            "crc": "3065692739",
+            "size": 157402,
+            "unityHash": "db1db63af28c5fbeca1b537414dd00a5",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3282,
+            "itemIds": [
+                3282
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_062/id30_062",
+            "bundleName": "spine_id30_062_1be83deb55db53b9d966.zip",
+            "sha256": "1be83deb55db53b9d966cdb751b8e7d07ca20ad6e627cf6d6a810902dd9f71fa",
+            "crc": "937502218",
+            "size": 114041,
+            "unityHash": "1be83deb55db53b9d966cdb751b8e7d0",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3283,
+            "itemIds": [
+                3283
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_063/id30_063",
+            "bundleName": "spine_id30_063_4d050a61d4b998e19d93.zip",
+            "sha256": "4d050a61d4b998e19d938fa2f7d9b7b983ceebdcc2454b9cdad7cb35c118d7af",
+            "crc": "17532892",
+            "size": 131206,
+            "unityHash": "4d050a61d4b998e19d938fa2f7d9b7b9",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3284,
+            "itemIds": [
+                3284
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_064/id30_064",
+            "bundleName": "spine_id30_064_afedc51e747d734fc359.zip",
+            "sha256": "afedc51e747d734fc3599d2ca2a74e7801fd2a5ed07404f7ccd5f499e7af4dd2",
+            "crc": "935016286",
+            "size": 120296,
+            "unityHash": "afedc51e747d734fc3599d2ca2a74e78",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3285,
+            "itemIds": [
+                3285
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_065/id30_065",
+            "bundleName": "spine_id30_065_0af373e1f5e1105e5044.zip",
+            "sha256": "0af373e1f5e1105e504480d2fb15bf24a1fba1b59402047c67c827c16f5756f4",
+            "crc": "4094195606",
+            "size": 125477,
+            "unityHash": "0af373e1f5e1105e504480d2fb15bf24",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3286,
+            "itemIds": [
+                3286
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_066/id30_066",
+            "bundleName": "spine_id30_066_6675293fe2d0ec60064b.zip",
+            "sha256": "6675293fe2d0ec60064b1c1a23efef99edd7d06b79a89ed50df88625665e475f",
+            "crc": "2632657877",
+            "size": 120085,
+            "unityHash": "6675293fe2d0ec60064b1c1a23efef99",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3287,
+            "itemIds": [
+                3287
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_067/id30_067",
+            "bundleName": "spine_id30_067_edce4fded6c35485d04b.zip",
+            "sha256": "edce4fded6c35485d04bd3e5b586d6c6141f751b178ce94e469b43ef4eb6afa9",
+            "crc": "766798909",
+            "size": 93779,
+            "unityHash": "edce4fded6c35485d04bd3e5b586d6c6",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3288,
+            "itemIds": [
+                3288
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_068/id30_068",
+            "bundleName": "spine_id30_068_3334b19286e4202f2412.zip",
+            "sha256": "3334b19286e4202f2412599eaf83d28b0cd740df7722108c5b37a2402f64d945",
+            "crc": "716666564",
+            "size": 121264,
+            "unityHash": "3334b19286e4202f2412599eaf83d28b",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3289,
+            "itemIds": [
+                3289
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_069/id30_069",
+            "bundleName": "spine_id30_069_86c570815450469f3c80.zip",
+            "sha256": "86c570815450469f3c801c94b536aaeb13f93cdbf6348d1bbdc3286d087aa4f2",
+            "crc": "2008516461",
+            "size": 116288,
+            "unityHash": "86c570815450469f3c801c94b536aaeb",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3290,
+            "itemIds": [
+                3290
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_070/id30_070",
+            "bundleName": "spine_id30_070_c4b8daa5ca0db55917e1.zip",
+            "sha256": "c4b8daa5ca0db55917e1c6e219b9e53ae3dc692c1d9846f0b62c707baef62d6f",
+            "crc": "3508122042",
+            "size": 187856,
+            "unityHash": "c4b8daa5ca0db55917e1c6e219b9e53a",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3291,
+            "itemIds": [
+                3291
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_071/id30_071",
+            "bundleName": "spine_id30_071_bc69e2b3d58fe9d59301.zip",
+            "sha256": "bc69e2b3d58fe9d59301ad72254c882e1f4b9047d3104c45c218eca79f980955",
+            "crc": "3852051026",
+            "size": 106197,
+            "unityHash": "bc69e2b3d58fe9d59301ad72254c882e",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3292,
+            "itemIds": [
+                3292
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_072/id30_072",
+            "bundleName": "spine_id30_072_52b2d080694c2dd1773e.zip",
+            "sha256": "52b2d080694c2dd1773eb8a4e38403077a97e7b664d347c1aa4d2889f5d2d5df",
+            "crc": "1900729654",
+            "size": 150520,
+            "unityHash": "52b2d080694c2dd1773eb8a4e3840307",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3293,
+            "itemIds": [
+                3293
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_073/id30_073",
+            "bundleName": "spine_id30_073_a7f47644ae3168d7e272.zip",
+            "sha256": "a7f47644ae3168d7e2723dc1b4d0712b214faf9f55f5c0cb4e57d7a4a735be6e",
+            "crc": "3492305592",
+            "size": 157400,
+            "unityHash": "a7f47644ae3168d7e2723dc1b4d0712b",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3294,
+            "itemIds": [
+                3294
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_074/id30_074",
+            "bundleName": "spine_id30_074_70705b63beeecb36da67.zip",
+            "sha256": "70705b63beeecb36da67d708086b692e397550e869b15609adafd54b9bad5a73",
+            "crc": "1029118892",
+            "size": 107735,
+            "unityHash": "70705b63beeecb36da67d708086b692e",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3295,
+            "itemIds": [
+                3295
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_075/id30_075",
+            "bundleName": "spine_id30_075_a12969d9439890bd76d9.zip",
+            "sha256": "a12969d9439890bd76d979447c766190da446a628b184a1d809ce447934feefe",
+            "crc": "3479747647",
+            "size": 79506,
+            "unityHash": "a12969d9439890bd76d979447c766190",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3296,
+            "itemIds": [
+                3296
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_076/id30_076",
+            "bundleName": "spine_id30_076_6d0981acc0ebe6dabf65.zip",
+            "sha256": "6d0981acc0ebe6dabf65dcd5a9d779d8501f8ca65cbff78d8329cccbb394a4d8",
+            "crc": "3428716669",
+            "size": 140138,
+            "unityHash": "6d0981acc0ebe6dabf65dcd5a9d779d8",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3297,
+            "itemIds": [
+                3297
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_077/id30_077",
+            "bundleName": "spine_id30_077_38839d75a060d427c425.zip",
+            "sha256": "38839d75a060d427c425a60a9be3820c6f752ddab7887eb284248013a775ce43",
+            "crc": "2656017376",
+            "size": 160185,
+            "unityHash": "38839d75a060d427c425a60a9be3820c",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3298,
+            "itemIds": [
+                3298
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_078/id30_078",
+            "bundleName": "spine_id30_078_93836278cd223956699d.zip",
+            "sha256": "93836278cd223956699d020c6db3a1ef9a6a5762f7168d90f180e186c51bd60a",
+            "crc": "2597481233",
+            "size": 123447,
+            "unityHash": "93836278cd223956699d020c6db3a1ef",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3299,
+            "itemIds": [
+                3299
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_079/id30_079",
+            "bundleName": "spine_id30_079_8ff25b6aad709cb71a01.zip",
+            "sha256": "8ff25b6aad709cb71a01b50665ff8bf0bdf3451fd9ec14370f4ec868f7a86a03",
+            "crc": "47018920",
+            "size": 221186,
+            "unityHash": "8ff25b6aad709cb71a01b50665ff8bf0",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3300,
+            "itemIds": [
+                3300
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_080/id30_080",
+            "bundleName": "spine_id30_080_b94cf9c16cd2002ed802.zip",
+            "sha256": "b94cf9c16cd2002ed80229e243db0411ac5f31cbb4f15d64b358fa49be944ac7",
+            "crc": "2525187719",
+            "size": 114343,
+            "unityHash": "b94cf9c16cd2002ed80229e243db0411",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3301,
+            "itemIds": [
+                3301
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_081/id30_081",
+            "bundleName": "spine_id30_081_ffff44a3c895d111a8de.zip",
+            "sha256": "ffff44a3c895d111a8de0d5418bc9811bee0fad778ca5d2415eccc01e95b362b",
+            "crc": "700818371",
+            "size": 141260,
+            "unityHash": "ffff44a3c895d111a8de0d5418bc9811",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3302,
+            "itemIds": [
+                3302
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_082/id30_082",
+            "bundleName": "spine_id30_082_2874d4b66a7f121b6f81.zip",
+            "sha256": "2874d4b66a7f121b6f81ed0a95088c9a6707383bb8e9c186f0a76cc610722085",
+            "crc": "800937785",
+            "size": 127018,
+            "unityHash": "2874d4b66a7f121b6f81ed0a95088c9a",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3303,
+            "itemIds": [
+                3303
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_083/id30_083",
+            "bundleName": "spine_id30_083_63d150b8bc9a331bc514.zip",
+            "sha256": "63d150b8bc9a331bc5141a43075a0b96435dd28289530a25379f7c01e091a877",
+            "crc": "3980148878",
+            "size": 124147,
+            "unityHash": "63d150b8bc9a331bc5141a43075a0b96",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3304,
+            "itemIds": [
+                3304
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_084/id30_084",
+            "bundleName": "spine_id30_084_5403dcfadd2241ec0022.zip",
+            "sha256": "5403dcfadd2241ec0022eb79f5a52a4708893c2fc6bab076b9898d60db188a1c",
+            "crc": "97861553",
+            "size": 148866,
+            "unityHash": "5403dcfadd2241ec0022eb79f5a52a47",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3305,
+            "itemIds": [
+                3305
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_085/id30_085",
+            "bundleName": "spine_id30_085_5832a6263cf651121eb5.zip",
+            "sha256": "5832a6263cf651121eb5ecdd2774715a121e8f696e12128a9cfdb2e2d23fc049",
+            "crc": "2889676432",
+            "size": 146356,
+            "unityHash": "5832a6263cf651121eb5ecdd2774715a",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3306,
+            "itemIds": [
+                3306
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_086/id30_086",
+            "bundleName": "spine_id30_086_01747da45cde8aa21166.zip",
+            "sha256": "01747da45cde8aa211667eaea96be209d0cf896e1418d23a9210ca5c674f6517",
+            "crc": "1756970849",
+            "size": 96862,
+            "unityHash": "01747da45cde8aa211667eaea96be209",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3307,
+            "itemIds": [
+                3307
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_087/id30_087",
+            "bundleName": "spine_id30_087_4753884868e6187da055.zip",
+            "sha256": "4753884868e6187da055ff9d31da14a8a4636163fd520527c4e2232fdb83cbf1",
+            "crc": "3578972465",
+            "size": 128522,
+            "unityHash": "4753884868e6187da055ff9d31da14a8",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3308,
+            "itemIds": [
+                3308
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_088/id30_088",
+            "bundleName": "spine_id30_088_4defdeac81d125c8b143.zip",
+            "sha256": "4defdeac81d125c8b143eede844fc994fbc61707730112baf4783b3a69f2b8fc",
+            "crc": "2350620600",
+            "size": 100230,
+            "unityHash": "4defdeac81d125c8b143eede844fc994",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3309,
+            "itemIds": [
+                3309
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_089/id30_089",
+            "bundleName": "spine_id30_089_ed3a4afefd4cdb6635fb.zip",
+            "sha256": "ed3a4afefd4cdb6635fbcde855adac40b4fd33afcb6a78369d7ab26e7d387e0d",
+            "crc": "1805858266",
+            "size": 112251,
+            "unityHash": "ed3a4afefd4cdb6635fbcde855adac40",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3310,
+            "itemIds": [
+                3310
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_090/id30_090",
+            "bundleName": "spine_id30_090_1cb1b62c2a208ee158fe.zip",
+            "sha256": "1cb1b62c2a208ee158fef681a08b1cb201d219577a9e6d0d58d2895c16cc9de6",
+            "crc": "724645540",
+            "size": 153300,
+            "unityHash": "1cb1b62c2a208ee158fef681a08b1cb2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3311,
+            "itemIds": [
+                3311
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_091/id30_091",
+            "bundleName": "spine_id30_091_bccb0cc9bf1f61456f1a.zip",
+            "sha256": "bccb0cc9bf1f61456f1a56f9d814239fdad9edc5d79e54b664ec8526b44be219",
+            "crc": "3581673714",
+            "size": 111129,
+            "unityHash": "bccb0cc9bf1f61456f1a56f9d814239f",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3312,
+            "itemIds": [
+                3312
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_092/id30_092",
+            "bundleName": "spine_id30_092_ef599fa9808509007c18.zip",
+            "sha256": "ef599fa9808509007c18bf0ba7aef732216c6aa9de59fe2013f10ecd97f33389",
+            "crc": "1973579904",
+            "size": 148785,
+            "unityHash": "ef599fa9808509007c18bf0ba7aef732",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3313,
+            "itemIds": [
+                3313
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_093/id30_093",
+            "bundleName": "spine_id30_093_65d89c2ddddb58dd80e5.zip",
+            "sha256": "65d89c2ddddb58dd80e57c223c16b759965a0374ebb8ee762a4a5b8909045110",
+            "crc": "3127793928",
+            "size": 155997,
+            "unityHash": "65d89c2ddddb58dd80e57c223c16b759",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3314,
+            "itemIds": [
+                3314
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_094/id30_094",
+            "bundleName": "spine_id30_094_78ba9a51939fc1f3fa27.zip",
+            "sha256": "78ba9a51939fc1f3fa27cd9e7efff0fa98343d18e549e992c6647e158a40525e",
+            "crc": "1867013701",
+            "size": 132529,
+            "unityHash": "78ba9a51939fc1f3fa27cd9e7efff0fa",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3315,
+            "itemIds": [
+                3315
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_095/id30_095",
+            "bundleName": "spine_id30_095_18e1b098aad7647a866e.zip",
+            "sha256": "18e1b098aad7647a866ee0100382b8f9356a94b9be7d6ace9aa790ec5392bbb0",
+            "crc": "2790521310",
+            "size": 185816,
+            "unityHash": "18e1b098aad7647a866ee0100382b8f9",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3316,
+            "itemIds": [
+                3316
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_096/id30_096",
+            "bundleName": "spine_id30_096_65c9762a403a59fdf2d2.zip",
+            "sha256": "65c9762a403a59fdf2d2155afa23fabd1f54a3e9f1a31651f95a037b053accd7",
+            "crc": "2282451746",
+            "size": 123849,
+            "unityHash": "65c9762a403a59fdf2d2155afa23fabd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3317,
+            "itemIds": [
+                3317
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_097/id30_097",
+            "bundleName": "spine_id30_097_d2fff07cf74eec6de612.zip",
+            "sha256": "d2fff07cf74eec6de612784c154808dee3b73e70e24550ce095abd5390c89870",
+            "crc": "2232079362",
+            "size": 97438,
+            "unityHash": "d2fff07cf74eec6de612784c154808de",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3318,
+            "itemIds": [
+                3318
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_098/id30_098",
+            "bundleName": "spine_id30_098_ac819fac61e09b04121b.zip",
+            "sha256": "ac819fac61e09b04121bf0f1fbef343a6d75adbdb30c65e78d6725d7d284482b",
+            "crc": "952184284",
+            "size": 126171,
+            "unityHash": "ac819fac61e09b04121bf0f1fbef343a",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3319,
+            "itemIds": [
+                3319
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_099/id30_099",
+            "bundleName": "spine_id30_099_5544dd3591bca56985f0.zip",
+            "sha256": "5544dd3591bca56985f037fc64ef47fe856160245030e5835ffd617f3eb536d2",
+            "crc": "353291259",
+            "size": 126107,
+            "unityHash": "5544dd3591bca56985f037fc64ef47fe",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3320,
+            "itemIds": [
+                3320
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_100/id30_100",
+            "bundleName": "spine_id30_100_81731a37c1b4db7ff491.zip",
+            "sha256": "81731a37c1b4db7ff49176360d3c4030fcf89daf068d1a49ff472bd3018b2bce",
+            "crc": "606785413",
+            "size": 132508,
+            "unityHash": "81731a37c1b4db7ff49176360d3c4030",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3321,
+            "itemIds": [
+                3321
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_101/id30_101",
+            "bundleName": "spine_id30_101_deb8df4084cd3c67d19f.zip",
+            "sha256": "deb8df4084cd3c67d19fbfbf32992d0a58a0a5289665e6deba09b3f1ab870af3",
+            "crc": "4067912995",
+            "size": 132375,
+            "unityHash": "deb8df4084cd3c67d19fbfbf32992d0a",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3322,
+            "itemIds": [
+                3322
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_102/id30_102",
+            "bundleName": "spine_id30_102_caab69b2ce815c2d0bdc.zip",
+            "sha256": "caab69b2ce815c2d0bdcbffd2e87231e34a94686915abf62a5187728f94a4732",
+            "crc": "1535303063",
+            "size": 131667,
+            "unityHash": "caab69b2ce815c2d0bdcbffd2e87231e",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3323,
+            "itemIds": [
+                3323
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_103/id30_103",
+            "bundleName": "spine_id30_103_2e378d97d2ae9cc6789b.zip",
+            "sha256": "2e378d97d2ae9cc6789b89ad0cb55866cbe773c3dbe6f9c50141f327aa628919",
+            "crc": "2911138932",
+            "size": 119271,
+            "unityHash": "2e378d97d2ae9cc6789b89ad0cb55866",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3324,
+            "itemIds": [
+                3324
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_104/id30_104",
+            "bundleName": "spine_id30_104_9077530e3e9c8b278ac3.zip",
+            "sha256": "9077530e3e9c8b278ac34320c860d1a5e89d1a2f143e63fd5ed31c6fcd5fe25f",
+            "crc": "3349932014",
+            "size": 144837,
+            "unityHash": "9077530e3e9c8b278ac34320c860d1a5",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3325,
+            "itemIds": [
+                3325
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_105/id30_105",
+            "bundleName": "spine_id30_105_91df7a87d7b628028a6f.zip",
+            "sha256": "91df7a87d7b628028a6fe9dc14933984465bc88ecfa56db7fb28d1265b55df63",
+            "crc": "1001486445",
+            "size": 111907,
+            "unityHash": "91df7a87d7b628028a6fe9dc14933984",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3326,
+            "itemIds": [
+                3326
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_106/id30_106",
+            "bundleName": "spine_id30_106_b387a29b23afaf2d700b.zip",
+            "sha256": "b387a29b23afaf2d700b64eeb1c377801d79ba73c5d76756aa4186c4ea009a46",
+            "crc": "2897997996",
+            "size": 112678,
+            "unityHash": "b387a29b23afaf2d700b64eeb1c37780",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3327,
+            "itemIds": [
+                3327
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_107/id30_107",
+            "bundleName": "spine_id30_107_ddc74649e401e060ed0c.zip",
+            "sha256": "ddc74649e401e060ed0cf5913194fd1d1cef2ad0ea9233a58b265aee5e6e1c8c",
+            "crc": "875448300",
+            "size": 99486,
+            "unityHash": "ddc74649e401e060ed0cf5913194fd1d",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3328,
+            "itemIds": [
+                3328
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_108/id30_108",
+            "bundleName": "spine_id30_108_1fe1caf84b4b4771d0a0.zip",
+            "sha256": "1fe1caf84b4b4771d0a09db609baaba2949d3292cf82a4988dfdb2bb76293c98",
+            "crc": "3417096811",
+            "size": 169329,
+            "unityHash": "1fe1caf84b4b4771d0a09db609baaba2",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3329,
+            "itemIds": [
+                3329
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_109/id30_109",
+            "bundleName": "spine_id30_109_908adc988d63febade9a.zip",
+            "sha256": "908adc988d63febade9a885987a50a4b9c2a2bdd06091c74bbed88170d5b9833",
+            "crc": "3654607625",
+            "size": 96731,
+            "unityHash": "908adc988d63febade9a885987a50a4b",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3330,
+            "itemIds": [
+                3330
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_110/id30_110",
+            "bundleName": "spine_id30_110_a798dda1d4d0409b7961.zip",
+            "sha256": "a798dda1d4d0409b7961adab8beffeee57d65fa1d6037feab2faca1e593a419c",
+            "crc": "3318000499",
+            "size": 104465,
+            "unityHash": "a798dda1d4d0409b7961adab8beffeee",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
+        },
+        {
+            "itemId": 3331,
+            "itemIds": [
+                3331
+            ],
+            "kind": "costume",
+            "resourceBase": "spine/costume/madao111/id30_111/id30_111",
+            "bundleName": "spine_id30_111_76500cd28bb2e82dd36a.zip",
+            "sha256": "76500cd28bb2e82dd36a024e76ac71bd3b05fca59d1b0698301f92a432ef7c4c",
+            "crc": "2932994382",
+            "size": 137730,
+            "unityHash": "76500cd28bb2e82dd36a024e76ac71bd",
+            "skeletonAsset": "skeleton",
+            "atlasAsset": "atlas",
+            "textureAssets": [
+                "texture_0"
+            ]
         }
     ]
 }
